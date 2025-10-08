@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Project - Portfolio Admin</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .admin-container {
+            max-width: 800px;
+            margin: 100px auto 50px;
+            padding: 2rem;
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .admin-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        
+        .form-label {
+            font-weight: 600;
+            color: var(--deep-purple);
+        }
+        
+        .form-input, .form-select, .form-textarea {
+            padding: 12px 16px;
+            border: 2px solid var(--medium-gray);
+            border-radius: var(--border-radius);
+            font-family: var(--body-font);
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-input:focus, .form-select:focus, .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary-orange);
+        }
+        
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .form-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: flex-end;
+            margin-top: 2rem;
+        }
+        
+        .btn-cancel {
+            background: var(--medium-gray);
+            color: var(--dark-text);
+        }
+        
+        .btn-cancel:hover {
+            background: #dc3545;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎨</span>
+                <span class="logo-text">BOLDDESIGN ADMIN</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">← Back to Portfolio</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="admin-container">
+        <h1>Add New Project</h1>
+        <form id="projectForm" class="admin-form">
+            <div class="form-group">
+                <label class="form-label">Project Title</label>
+                <input type="text" class="form-input" id="projectTitle" required>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Category</label>
+                <select class="form-select" id="projectCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="ui-ux">UI/UX Design</option>
+                    <option value="graphic">Graphic Design</option>
+                    <option value="photo">Photography</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Description</label>
+                <textarea class="form-textarea" id="projectDescription" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Image URL</label>
+                <input type="url" class="form-input" id="projectImage" placeholder="https://example.com/image.jpg">
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Project Details (Case Study)</label>
+                <textarea class="form-textarea" id="projectDetails" placeholder="Problem, Process, Solution, Results..."></textarea>
+            </div>
+            
+            <div class="form-actions">
+                <button type="button" class="btn btn-cancel" onclick="window.history.back()">Cancel</button>
+                <button type="submit" class="btn btn-primary">Add Project</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

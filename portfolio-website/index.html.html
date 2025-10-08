@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Your Name] - UI/UX Designer & Creative Professional</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎨</span>
+                <span class="logo-text">BOLDDESIGN</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="admin/add-project.html" class="nav-link admin-btn">+ Add Project</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">NGUYEN VAN A</h1>
+            <p class="hero-subtitle">UI/UX Designer • Graphic Designer • Photographer</p>
+            <p class="hero-quote">"Creating bold experiences through minimal design"</p>
+            <div class="hero-buttons">
+                <a href="#work" class="btn btn-primary">🎯 View Projects</a>
+                <a href="#contact" class="btn btn-secondary">💬 Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section id="work" class="work">
+        <div class="container">
+            <h2 class="section-title">🎨 Selected Projects</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
+                <button class="filter-btn" data-filter="graphic">Graphic</button>
+                <button class="filter-btn" data-filter="photo">Photo</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Overview -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">🎯 My Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🎯</div>
+                    <h3>UI/UX Design</h3>
+                    <ul>
+                        <li>User Research & Analysis</li>
+                        <li>Wireframing & Prototyping</li>
+                        <li>Interaction Design</li>
+                        <li>Usability Testing</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Graphic Design</h3>
+                    <ul>
+                        <li>Brand Identity</li>
+                        <li>Print & Digital Design</li>
+                        <li>Typography & Layout</li>
+                        <li>Creative Direction</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📸</div>
+                    <h3>Photography</h3>
+                    <ul>
+                        <li>Portrait Photography</li>
+                        <li>Product Shots</li>
+                        <li>Photo Editing</li>
+                        <li>Creative Composition</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="images/profile.jpg" alt="Your Name" class="profile-img">
+                        <div class="geometric-overlay"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">👋 Hi, I'm [Your Name]</h2>
+                    <p class="about-text">I'm a passionate designer with 5+ years of experience creating digital experiences that blend bold aesthetics with minimalist principles. My approach combines strategic thinking with creative execution to deliver solutions that are both beautiful and functional.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary">📄 Download Resume</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial">
+        <div class="container">
+            <blockquote class="testimonial-quote">
+                "An exceptional designer who transformed our digital presence with innovative solutions and attention to detail. The projects delivered exceeded our expectations in both aesthetics and functionality."
+            </blockquote>
+            <cite class="testimonial-author">- Client Name, Creative Director at Agency</cite>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">🚀 Ready to Start Your Project?</h2>
+            <p class="contact-subtitle">Let's create something amazing together. Get in touch and let's discuss your ideas!</p>
+            <div class="contact-buttons">
+                <a href="mailto:hello@yourportfolio.com" class="btn btn-primary">📧 Email Me</a>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="Dribbble">🎨</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2024 [Your Name]. Made with ❤️ and lots of ☕</p>
+                <a href="#home" class="back-to-top">↑ Back to Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
